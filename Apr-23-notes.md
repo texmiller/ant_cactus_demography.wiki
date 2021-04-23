@@ -2,3 +2,4 @@
 * model flowerbud viability and size-independent, and use posterior predictive check (overlay plots) to make sure the binomial fits well, and that we don't need an overdispersion parameter
 * we discussed how we don't have seed number data for "other" ants; could use vacant value or mean of vacant, crem, liom; could also collect fruits in Aug/Sept for new data collection
 * fix survival fits or visualizations
+* goal for next week Apr 30: finalize and visualize all demographic vital rate models, including posterior predictive checks
