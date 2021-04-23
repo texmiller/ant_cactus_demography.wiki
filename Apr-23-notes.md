@@ -4,3 +4,4 @@
 * fix survival fits or visualizations
 * goal for next week Apr 30: finalize and visualize all demographic vital rate models, including posterior predictive checks
 * read more about theory and practice of multinomial regression before trying to code or fit anything. when we are ready to fit, start with toy simulations
+* read about IPM theory (Ellner and Rees papers). Have a look at Elderd and Miller 2016 (and code online) for cholla-specific model.
