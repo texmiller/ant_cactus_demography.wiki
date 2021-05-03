@@ -1,3 +1,4 @@
 * update flowerbud functions with correct link function (and update code generally for Tom to run)
 * for survival (and all vital rates?), use means of parameter distributions, not means of the functions
 * update visualizations for growth model
+* may need to update growth variance with ant and size -dependence
