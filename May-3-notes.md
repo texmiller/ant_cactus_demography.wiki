@@ -2,3 +2,4 @@
 * for survival (and all vital rates?), use means of parameter distributions, not means of the functions
 * update visualizations for growth model
 * may need to update growth variance with ant and size -dependence
+* fit multinomial model with real data using size covariate, with year and plot random effects
