@@ -9,3 +9,4 @@
 **Endophyte stuff**
 * Ali will have questions and ideas for new data collection
 * Think about sampling protocol for Elymus virginicus
+* Tom will check on whether we have E+/E- AGHY seeds in the lab
